@@ -1,2 +1,2 @@
-# Kartopu-photos-v0.3
+# Kartopu-photos
 kartopu photo
